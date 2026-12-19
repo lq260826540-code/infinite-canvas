@@ -1,6 +1,5 @@
 import { PluginPageView } from "@infinite-canvas/workbench/components/plugins/plugin-contributions";
 import { createBrowserRouter, Outlet } from "react-router-dom";
-
 import { AnalyticsTracker } from "@/components/layout/analytics-tracker";
 import UserLayout from "@infinite-canvas/workbench/layouts/user-layout";
 import AssetsPage from "@infinite-canvas/workbench/pages/assets";
@@ -32,4 +31,4 @@ export const router = createBrowserRouter([
             { path: "*", element: <NotFound /> },
         ],
     },
-]);
+], { basename: import.meta.env.BASE_URL });
